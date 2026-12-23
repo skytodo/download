@@ -1,0 +1,12 @@
+/[vV][0-9]*/
+*.dmg
+.DS_Store
+__pycache__/
+.vostlinx-packaging.*/
+/.package-dmg-last*
+
+/build/
+*.egg-info/
+
+.mac-release.yml
+.package-dmg-last
